@@ -1,19 +1,19 @@
 week,chain,name,supply,probes,uptime,p50_ms,p95_ms,weakest_day
-2026-W47,arbitrum_one,Arbitrum One,all,728,1.0,52,162,2026-11-16
-2026-W47,base_mainnet,Base Mainnet,all,751,1.0,67,164,2026-11-16
-2026-W47,eth_mainnet,Ethereum Mainnet,all,751,1.0,64,158,2026-11-16
-2026-W47,optimism_mainnet,OP Mainnet,all,728,1.0,58,155,2026-11-16
-2026-W47,polygon_pos,Polygon PoS,all,546,1.0,53,135,2026-11-16
-2026-W47,solana_mainnet,Solana Mainnet,all,546,1.0,55,252,2026-11-16
-2026-W47,arbitrum_one,Arbitrum One,contracted,273,1.0,46,,
-2026-W47,arbitrum_one,Arbitrum One,public pool,455,1.0,72,,
-2026-W47,base_mainnet,Base Mainnet,contracted,273,1.0,50,,
-2026-W47,base_mainnet,Base Mainnet,public pool,478,0.99372,73,,
-2026-W47,eth_mainnet,Ethereum Mainnet,contracted,273,1.0,50,,
-2026-W47,eth_mainnet,Ethereum Mainnet,public pool,478,0.95607,69,,
-2026-W47,optimism_mainnet,OP Mainnet,contracted,273,1.0,48,,
-2026-W47,optimism_mainnet,OP Mainnet,public pool,455,1.0,59,,
-2026-W47,polygon_pos,Polygon PoS,contracted,273,1.0,52,,
-2026-W47,polygon_pos,Polygon PoS,public pool,273,1.0,54,,
-2026-W47,solana_mainnet,Solana Mainnet,contracted,273,1.0,49,,
-2026-W47,solana_mainnet,Solana Mainnet,public pool,273,1.0,63,,
+2026-W47,arbitrum_one,Arbitrum One,all,16128,1.0,56,180,2026-11-19
+2026-W47,base_mainnet,Base Mainnet,all,16632,1.0,75,167,2026-11-20
+2026-W47,eth_mainnet,Ethereum Mainnet,all,16596,1.0,70,168,2026-11-17
+2026-W47,optimism_mainnet,OP Mainnet,all,16128,1.0,61,163,2026-11-22
+2026-W47,polygon_pos,Polygon PoS,all,12096,1.0,58,155,2026-11-16
+2026-W47,solana_mainnet,Solana Mainnet,all,12096,1.0,56,682,2026-11-22
+2026-W47,arbitrum_one,Arbitrum One,contracted,6048,1.0,47,,
+2026-W47,arbitrum_one,Arbitrum One,public pool,10080,0.9999,80,,
+2026-W47,base_mainnet,Base Mainnet,contracted,6048,0.99983,56,,
+2026-W47,base_mainnet,Base Mainnet,public pool,10584,0.98536,84,,
+2026-W47,eth_mainnet,Ethereum Mainnet,contracted,6012,0.99983,53,,
+2026-W47,eth_mainnet,Ethereum Mainnet,public pool,10584,0.95437,73,,
+2026-W47,optimism_mainnet,OP Mainnet,contracted,6048,1.0,54,,
+2026-W47,optimism_mainnet,OP Mainnet,public pool,10080,0.9998,62,,
+2026-W47,polygon_pos,Polygon PoS,contracted,6048,0.99983,56,,
+2026-W47,polygon_pos,Polygon PoS,public pool,6048,0.99967,58,,
+2026-W47,solana_mainnet,Solana Mainnet,contracted,6048,1.0,50,,
+2026-W47,solana_mainnet,Solana Mainnet,public pool,6048,0.99504,66,,
