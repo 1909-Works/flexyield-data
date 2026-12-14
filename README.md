@@ -6,6 +6,7 @@ Licence: CC BY 4.0 (see LICENSE). Cite as: FlexYield public-pool reliability dat
 
 | Week | CSV | JSON | Report |
 |---|---|---|---|
+| 2026-W51 | [csv](weekly/2026-W51.csv) | [json](weekly/2026-W51.json) | https://flexyield.io/reliability/2026-W51 |
 | 2026-W50 | [csv](weekly/2026-W50.csv) | [json](weekly/2026-W50.json) | https://flexyield.io/reliability/2026-W50 |
 | 2026-W49 | [csv](weekly/2026-W49.csv) | [json](weekly/2026-W49.json) | https://flexyield.io/reliability/2026-W49 |
 | 2026-W48 | [csv](weekly/2026-W48.csv) | [json](weekly/2026-W48.json) | https://flexyield.io/reliability/2026-W48 |
